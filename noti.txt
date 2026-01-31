@@ -1,0 +1,26 @@
+CUS0001|Alert: Hello!
+CUS0002|Your ticket has been booked! 1 seat(s) from KL Sentral to Taiping on 01/05/2025 at 08:00. Safe travels!
+CUS0002|Payment received: RM136.00 via Online banking. Thank you for booking with us!
+CUS0001|Your ticket has been booked! 1 seat(s) from KL Sentral to Taiping on 01/05/2025 at 10:00. Safe travels!
+CUS0001|Payment received: RM68.00 via Online banking. Thank you for booking with us!
+CUS0006|Your ticket has been booked! 1 seat(s) from taiping to kl sentral on 01/05/2025 at 14:00. Safe travels!
+CUS0006|Payment received: RM68.00 via Touch n Go E-Wallet. Thank you for booking with us!
+CUS0005|Your ticket has been booked! 1 seat(s) from KL Sentral to Taiping on 01/05/2025 at 08:00. Safe travels!
+CUS0005|Payment received: RM68.00 via Touch n Go E-Wallet. Thank you for booking with us!
+CUS0001|Your ticket has been booked! 1 seat(s) from KL Sentral to Taiping on 01/05/2025 at 10:00. Safe travels!
+CUS0001|Payment received: RM68.00 via . Thank you for booking with us!
+CUS0001|Alert: Happy wednesday!
+CUS0002|Alert: Happy wednesday!
+CUS0003|Alert: Happy wednesday!
+CUS0004|Alert: Happy wednesday!
+CUS0005|Alert: Happy wednesday!
+CUS0006|Alert: Happy wednesday!
+CUS0001|Alert: HELLO!
+CUS0002|Alert: HELLO!
+CUS0005|Alert: HELLO!
+CUS0001|Alert: HEllo!!!!!!
+CUS0007|Your ticket has been booked! 1 seat(s) from KL Sentral to Taiping on 01/05/2025 at 10:00. Safe travels!
+CUS0007|Payment received: RM136.00 via Touch n Go E-Wallet. Thank you for booking with us!
+CUS0007|Your ticket has been booked! 1 seat(s) from Batu Pahat to KL Sentral on 03/05/2025 at 12:00. Safe travels!
+CUS0007|Payment received: RM68.00 via Touch n Go E-Wallet. Thank you for booking with us!
+CUS0007|Ticket Cancelled. Booking ID: BK0009 has been cancelled.

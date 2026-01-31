@@ -1,0 +1,7 @@
+CUS0001|zhixuan|Zhixuan@1225|Law_Zhi_Xuan|lzx@gmail.com|01234567890
+CUS0002|Jay|Jay@888|Jay_Chow|jaychow@gmail.com|01234567890
+CUS0003|embertio|Embertio@890|Ember_Tio|ember890@gmail.com|01234567890
+CUS0004|kimchi|Kimchi@123|Kim_Chi_Teo|kimchi123@gmail.com|78945612301
+CUS0005|Kimchi|EnEn011553@|kimmy|khee@gmail.com|0167832649
+CUS0006|BunBun|BBbb*1|Bun Bun Lim|bunbun@hotmail.com|01234567890
+CUS0007|Lily|Popular@123|Lily_Teo|lily@gmail.com|0167832649

@@ -1,0 +1,8 @@
+CUS0001|KL_Sentral|Taiping
+CUS0001|KL_Sentral|Ipoh
+CUS0002|KL_Sentral|Taiping
+CUS0005|KL_Sentral|Taiping
+CUS0006|taiping|kl_sentral
+CUS0001|kl_sental|genting_highland
+CUS0007|KL_Sentral|Taiping
+CUS0007|batu_pahat|melaka

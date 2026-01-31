@@ -1,0 +1,8 @@
+CUS0001|Online banking
+CUS0001|Credit/Debit Card
+CUS0002|Online banking
+CUS0005|Online banking
+CUS0005|Touch n Go E-Wallet
+CUS0006|Touch n Go E-Wallet
+CUS0007|Touch n Go E-Wallet
+CUS0007|ShopeePay
